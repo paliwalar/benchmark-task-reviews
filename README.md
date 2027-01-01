@@ -25,7 +25,7 @@ I'm learning to judge and design tasks for AI coding agents. For each review, I 
 I did these reviews with Claude Code, an AI coding assistant.
 
 - **My part:** I wrote the first notes on the purpose, tests and solution, proposed most of the ideas for the wrong and cheating solutions, started the agent runs, labelled each run before seeing the assistant's labels, and decided the verdict.
-- **Claude Code's part:** it explained code, ran the reference solution, wrote and ran the wrong and cheating solutions, and checked my facts. It also pointed out issues I had missed, including that the values of Y are never checked in bn-fit-modify, and suggested the solution that ignores `n_init` in scikit-learn-13142.
+- **Claude Code's part:** it explained code, ran the reference solution, wrote and ran the wrong and cheating solutions, and checked my facts. It also pointed out issues I had missed, including that the values of Y are never checked in bn-fit-modify, and suggested the solution that ignores `n_init` in scikit-learn-13142, building on my point that a fix must not break that setting.
 - **The writing:** I drafted the write-up, Claude Code revised it, and I approved the final version. Claude Code drafted this README.
 
 The agent being tested was also Claude Code, running Claude Sonnet 5.5.
